@@ -1,0 +1,24 @@
+
+Artificial Intelligence is a branch of computer science that enables machines to perform tasks that normally require human intelligence. It is widely used in healthcare, education, business, and transportation.
+
+Machine Learning is a subset of Artificial Intelligence. It allows computers to learn from data and improve their performance without being explicitly programmed for every task.
+
+Deep Learning is a part of Machine Learning that uses artificial neural networks to process complex information. It is commonly used in image recognition, speech processing, and natural language understanding.
+
+Generative AI is a technology that creates new content such as text, images, music, and videos. Models like GPT and Stable Diffusion are popular examples of Generative AI.
+
+Natural Language Processing enables computers to understand, interpret, and generate human language. It is used in chatbots, language translation, sentiment analysis, and virtual assistants.
+
+Robotics combines computer science, engineering, and artificial intelligence to create machines that can perform physical tasks. Robots are widely used in manufacturing, healthcare, and space exploration.
+
+Artificial Intelligence is transforming healthcare by helping doctors analyse medical images, identify diseases, and support medical research. AI can improve the speed and accuracy of healthcare services.
+
+Self-driving cars use artificial intelligence, sensors, and computer vision to understand their surroundings and make driving decisions. This technology aims to improve road safety and transportation.
+
+Cloud computing allows users to store data and access computing resources through the internet. It supports modern technologies such as artificial intelligence, big data, and online applications.
+
+Computer Vision is a field of artificial intelligence that enables computers to understand images and videos. It is used in facial recognition, object detection, medical imaging, and autonomous vehicles.
+
+Large Language Models are AI systems trained on large amounts of text. They can answer questions, summarize documents, translate languages, and generate human-like text.
+
+The future of technology will involve greater integration of artificial intelligence, automation, robotics, and cloud computing. These innovations are expected to change how people work, learn, and communicate.
